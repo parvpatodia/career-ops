@@ -8,7 +8,7 @@
 ## Laksh.ai — AI Biomechanics Analysis Platform
 
 **Status:** Active (Dec 2025 – Present)
-**GitHub:** https://github.com/parvpatodia/laksh-ai
+**GitHub:** https://github.com/parvpatodia/Laksh_AI
 **Domain:** Computer vision, biomechanics, sports AI, LLM applications
 
 ### What it does
@@ -33,7 +33,7 @@ A computer vision platform that analyzes basketball jump-shot mechanics using ma
 ## Vision Transformer for Urban Change Detection
 
 **Status:** Active (Jan 2025 – Present)
-**GitHub:** https://github.com/parvpatodia/vision-transformer-change-detection
+**GitHub:** https://github.com/parvpatodia/vit-from-scratch
 **Domain:** Computer vision, remote sensing, transformers, segmentation
 
 ### What it does
@@ -57,7 +57,7 @@ A Vision Transformer implemented from scratch in PyTorch for bi-temporal urban c
 ## TaskRoute — LLM Provider Optimization Engine
 
 **Status:** Completed (Jan 2025 – Feb 2025)
-**GitHub:** https://github.com/parvpatodia/taskroute
+**GitHub:** (private repository)
 **Domain:** Multi-agent systems, LLM infrastructure, cost optimization, API design
 
 ### What it does
