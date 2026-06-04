@@ -98,29 +98,42 @@ export default function Research() {
               NTU School of Mechanical and Aerospace Engineering
             </p>
 
-            <p style={{ fontSize: "14px", color: "#94a3b8", margin: 0, lineHeight: 1.6 }}>
-              Details pending. Contact for more information.
-            </p>
-
-            <div
+            <h4
               style={{
-                marginTop: "16px",
-                padding: "12px 16px",
-                background: "rgba(251,191,36,0.05)",
-                border: "1px solid rgba(251,191,36,0.15)",
-                borderRadius: "8px",
-                display: "inline-flex",
-                alignItems: "center",
-                gap: "8px",
+                fontFamily: "'Space Grotesk', sans-serif",
+                fontSize: "15px",
+                fontWeight: 600,
+                color: "#cbd5e1",
+                margin: "0 0 10px",
               }}
             >
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden>
-                <circle cx="7" cy="7" r="6" stroke="#fbbf24" strokeWidth="1.2" />
-                <path d="M7 4v3.5l2 2" stroke="#fbbf24" strokeWidth="1.2" strokeLinecap="round" />
-              </svg>
-              <span style={{ fontSize: "12px", color: "#fbbf24", fontWeight: 500 }}>
-                This section will be updated once the FYP details are confirmed.
-              </span>
+              Automated Mobile Robot Next Generation E-Drivetrain
+            </h4>
+
+            <p style={{ fontSize: "14px", color: "#94a3b8", margin: 0, lineHeight: 1.6 }}>
+              Designed and developed a next-generation electric drivetrain for an automated mobile robot,
+              integrating mechanical design with embedded control systems. The project involved drivetrain
+              architecture, motor selection, power electronics, and motion control algorithms for autonomous
+              navigation in structured environments.
+            </p>
+
+            <div style={{ marginTop: "16px", display: "flex", gap: "8px", flexWrap: "wrap" }}>
+              {["Mobile Robotics", "Electric Drivetrain", "Motion Control", "Embedded Systems", "Mechanical Design"].map((tag) => (
+                <span
+                  key={tag}
+                  style={{
+                    fontSize: "11px",
+                    padding: "3px 10px",
+                    background: "rgba(129,140,248,0.08)",
+                    border: "1px solid rgba(129,140,248,0.2)",
+                    borderRadius: "100px",
+                    color: "#818cf8",
+                    fontWeight: 500,
+                  }}
+                >
+                  {tag}
+                </span>
+              ))}
             </div>
           </div>
         </motion.div>

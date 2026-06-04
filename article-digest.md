@@ -161,3 +161,19 @@ A Contrastive Reasoning Prompt Optimization framework that creates prompts effec
 - AWS (EC2, S3, CloudWatch) hands-on experience
 - Cross-functional collaboration with DevOps teams
 - Relevant for platform, infrastructure-adjacent, or MLOps roles that need SRE mindset
+
+---
+
+## NTU Final Year Project — Automated Mobile Robot Next Generation E-Drivetrain
+
+**Status:** Completed (2024)
+**Institution:** Nanyang Technological University, School of Mechanical and Aerospace Engineering
+**Author:** Parv Patodia
+
+### What it is
+Designed and developed a next-generation electric drivetrain for an automated mobile robot. The project bridges mechanical engineering and intelligent systems — covering drivetrain architecture, motor selection, power electronics, and motion control algorithms for autonomous navigation in structured environments.
+
+### Relevance
+- Foundational robotics and mechanical systems work underpinning later AV/perception experience
+- Cross-disciplinary: mechanical design + embedded control + autonomous navigation
+- Relevant for robotics, autonomous systems, and mechatronics roles
