@@ -2,7 +2,10 @@
 
 ## Pipeline completo
 
-1. Lee `cv.md` como fuentes de verdad
+1. Lee `cv.md` y el variant apropiado de `resumes/` como fuentes de verdad
+   - **NUEVO:** Lee `modes/resume-select.md` y detecta el archetype del JD → selecciona el archivo en `resumes/`
+   - Usa el variant seleccionado como base para el PDF (NO siempre cv.md)
+   - Reporta: "Resume variant selected: resumes/{variant}.md — Reason: [1-2 sentences]"
 2. Pide al usuario el JD si no está en contexto (texto o URL)
 3. Extrae 15-20 keywords del JD
 4. Detecta idioma del JD → idioma del CV (EN default)

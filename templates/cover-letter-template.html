@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{NAME}} — Cover Letter</title>
+<style>
+  @font-face {
+    font-family: 'Space Grotesk';
+    src: url('./fonts/space-grotesk-latin.woff2') format('woff2');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'DM Sans';
+    src: url('./fonts/dm-sans-latin.woff2') format('woff2');
+    font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    line-height: 1.6;
+    color: #1a1a2e;
+    background: #ffffff;
+    width: {{PAGE_WIDTH}};
+    margin: 0 auto;
+    padding: 0.6in;
+  }
+
+  /* ── Header (matches CV exactly) ── */
+  .header {
+    margin-bottom: 28px;
+  }
+
+  .name {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #1a1a2e;
+    margin-bottom: 6px;
+  }
+
+  .header-divider {
+    height: 2px;
+    background: linear-gradient(to right, hsl(187,74%,32%), hsl(270,70%,45%));
+    margin-bottom: 8px;
+    border-radius: 2px;
+  }
+
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    font-size: 10.5px;
+    color: #444;
+    align-items: center;
+  }
+
+  .contact-row a {
+    color: hsl(270,70%,45%);
+    text-decoration: none;
+  }
+
+  .contact-row span::before {
+    content: "·";
+    margin-right: 16px;
+    color: #bbb;
+  }
+
+  .contact-row span:first-child::before {
+    content: none;
+  }
+
+  /* ── Date and Recipient ── */
+  .meta {
+    margin-bottom: 24px;
+    color: #555;
+    font-size: 10.5px;
+  }
+
+  .meta .date {
+    margin-bottom: 14px;
+    color: #777;
+  }
+
+  .recipient {
+    line-height: 1.5;
+  }
+
+  .recipient strong {
+    color: #1a1a2e;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+  }
+
+  /* ── Salutation ── */
+  .salutation {
+    margin-bottom: 16px;
+    font-size: 11px;
+    color: #1a1a2e;
+  }
+
+  /* ── Body ── */
+  .body-text {
+    margin-bottom: 14px;
+    font-size: 11px;
+    color: #2a2a3e;
+    line-height: 1.7;
+    text-align: left;
+  }
+
+  /* ── Closing ── */
+  .closing {
+    margin-top: 28px;
+    font-size: 11px;
+    color: #1a1a2e;
+    line-height: 1.8;
+  }
+
+  .closing .signature-name {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    color: hsl(270,70%,45%);
+    margin-top: 6px;
+  }
+
+  /* ── Print ── */
+  @page {
+    margin: 0;
+    size: {{PAGE_WIDTH}} auto;
+  }
+
+  @media print {
+    body { padding: 0.6in; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- Header — identical to CV -->
+  <div class="header">
+    <div class="name">{{NAME}}</div>
+    <div class="header-divider"></div>
+    <div class="contact-row">
+      <span>{{PHONE}}</span>
+      <span><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></span>
+      <span><a href="{{LINKEDIN_URL}}">{{LINKEDIN_DISPLAY}}</a></span>
+      <span><a href="{{GITHUB_URL}}">{{GITHUB_DISPLAY}}</a></span>
+      {{#if PORTFOLIO_URL}}<span><a href="{{PORTFOLIO_URL}}">{{PORTFOLIO_DISPLAY}}</a></span>{{/if}}
+      <span>{{LOCATION}}</span>
+    </div>
+  </div>
+
+  <!-- Date -->
+  <div class="meta">
+    <div class="date">{{DATE}}</div>
+
+    <!-- Recipient (fill if known; omit block if not) -->
+    {{#if RECIPIENT_NAME}}
+    <div class="recipient">
+      <strong>{{RECIPIENT_NAME}}</strong><br>
+      {{#if RECIPIENT_TITLE}}{{RECIPIENT_TITLE}}<br>{{/if}}
+      {{COMPANY_NAME}}
+    </div>
+    {{/if}}
+  </div>
+
+  <!-- Salutation -->
+  <div class="salutation">{{SALUTATION}}</div>
+
+  <!-- Body paragraphs — replace with generated content -->
+  {{BODY_PARAGRAPHS}}
+
+  <!-- Closing -->
+  <div class="closing">
+    {{CLOSING_LINE}}<br><br>
+    <div class="signature-name">{{NAME}}</div>
+  </div>
+
+</body>
+</html>
